@@ -1,0 +1,190 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arunav | Discord Bot Developer</title>
+  <link rel="icon" type="image/png" href="https://i.imgur.com/g8o468o.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: #0a0a0f;
+      color: #e0e0e0;
+      overflow: hidden;
+      height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: #0a0a0f;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+    .page-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .landing {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 30% 30%, rgba(155,89,182,0.1), transparent 60%),
+        radial-gradient(ellipse at 70% 70%, rgba(0,210,255,0.07), transparent 60%);
+    }
+    .particle {
+      position: absolute;
+      width: 3px; height: 3px;
+      background: linear-gradient(135deg, #9B59B6, #00D2FF);
+      border-radius: 50%;
+      opacity: 0.25;
+      animation: float linear infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+      10% { opacity: 0.25; }
+      90% { opacity: 0.25; }
+      100% { transform: translateY(-10vh) rotate(720deg); opacity: 0; }
+    }
+    .landing-content { position: relative; z-index: 1; }
+    .landing-badge {
+      display: inline-block;
+      padding: 8px 20px;
+      border-radius: 100px;
+      background: rgba(155,89,182,0.12);
+      border: 1px solid rgba(155,89,182,0.25);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: #9B59B6;
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 0.8s ease 0.2s forwards;
+    }
+    .landing-logo {
+      font-size: 72px;
+      font-weight: 900;
+      color: #fff;
+      letter-spacing: -2px;
+      margin-bottom: 12px;
+      line-height: 1;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 0.8s ease 0.4s forwards;
+    }
+    .landing-logo span {
+      background: linear-gradient(135deg, #9B59B6, #00D2FF);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .landing-tagline {
+      font-size: 18px;
+      color: #8888aa;
+      margin-bottom: 48px;
+      max-width: 450px;
+      line-height: 1.7;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 0.8s ease 0.6s forwards;
+    }
+    .landing-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 18px 48px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #9B59B6, #00D2FF);
+      color: #fff;
+      font-weight: 700;
+      font-size: 18px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.3s cubic-bezier(0.4,0,0.2,1);
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 0.8s ease 0.8s forwards;
+    }
+    .landing-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 40px rgba(155,89,182,0.4);
+    }
+    .landing-links {
+      position: absolute;
+      bottom: 40px;
+      display: flex;
+      gap: 24px;
+      opacity: 0;
+      animation: fadeIn 0.8s ease 1s forwards;
+    }
+    .landing-links a {
+      color: #8888aa;
+      font-size: 20px;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+    .landing-links a:hover { color: #9B59B6; }
+    @keyframes fadeUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+    @media (max-width: 600px) {
+      .landing-logo { font-size: 48px; }
+      .landing-tagline { font-size: 16px; }
+      .landing-btn { padding: 16px 36px; font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-overlay" id="pageOverlay"></div>
+  <div class="landing" id="particles">
+    <div class="landing-content">
+      <div class="landing-badge">DISCORD BOT DEVELOPER</div>
+      <h1 class="landing-logo">Arunav<span>.</span></h1>
+      <p class="landing-tagline">Premium Discord bots built with clean code, modern components, and production-grade reliability.</p>
+      <a class="landing-btn" id="enterBtn">Enter Portfolio <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="landing-links">
+      <a href="https://discord.com/users/arunav12345" target="_blank" title="Discord"><i class="fab fa-discord"></i></a>
+      <a href="https://github.com/arunavvishwakarma3-max" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+      <a href="mailto:arunavvishwakarma3@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+    </div>
+  </div>
+  <script>
+    const container = document.getElementById('particles');
+    for (let i = 0; i < 20; i++) {
+      const p = document.createElement('div');
+      p.className = 'particle';
+      p.style.left = Math.random() * 100 + '%';
+      p.style.animationDuration = (10 + Math.random() * 15) + 's';
+      p.style.animationDelay = (Math.random() * 10) + 's';
+      p.style.width = p.style.height = (2 + Math.random() * 4) + 'px';
+      container.appendChild(p);
+    }
+
+    document.getElementById('enterBtn').addEventListener('click', () => {
+      const overlay = document.getElementById('pageOverlay');
+      overlay.classList.add('active');
+      setTimeout(() => {
+        window.location.href = 'portfolio.html';
+      }, 600);
+    });
+  </script>
+</body>
+</html>

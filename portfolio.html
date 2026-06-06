@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arunav | Discord Bot Developer</title>
+  <link rel="icon" type="image/png" href="https://i.imgur.com/g8o468o.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .page-enter {
+      position: fixed; inset: 0; z-index: 9999;
+      background: #0a0a0f; pointer-events: none;
+      animation: pageFade 0.8s ease 0.1s forwards;
+    }
+    @keyframes pageFade {
+      from { opacity: 1; }
+      to { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-enter" id="pageEnter"></div>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Arunav<span class="logo-dot">.</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="portfolio.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="faq.html" class="nav-link">FAQ</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">DISCORD BOT DEVELOPER</div>
+      <h1 class="hero-title">I Build <span class="gradient-text">Premium</span> Discord Bots</h1>
+      <p class="hero-sub">Custom Discord bots with modern components, clean code, and production-grade reliability.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View My Work <i class="fas fa-arrow-right"></i></a>
+        <a href="#contact" class="btn-outline">Hire Me <i class="fas fa-envelope"></i></a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item"><span class="stat-num" data-count="150">0</span><span class="stat-label">Commands Built</span></div>
+        <div class="stat-item"><span class="stat-num" data-count="19">0</span><span class="stat-label">Systems Integrated</span></div>
+        <div class="stat-item"><span class="stat-num" data-count="12">0</span><span class="stat-label">Bots Delivered</span></div>
+        <div class="stat-item"><span class="stat-num" data-count="100">0</span><span class="stat-label">Satisfaction</span></div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- WHY ME -->
+  <section class="section" id="why">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-badge">WHY CHOOSE ME</span>
+        <h2>Trusted Expertise, <span class="gradient-text">Proven Results</span></h2>
+        <p>I don't just write code — I build reliable, scalable Discord solutions used by real communities with hundreds of active users.</p>
+      </div>
+      <div class="grid-3 fade-in-group">
+        <div class="trust-card">
+          <div class="trust-icon"><i class="fas fa-bolt"></i></div>
+          <h3>Component V2 Ready</h3>
+          <p>Buttons, modals, select menus, persistent views, pagination. Your bot feels native and polished.</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon"><i class="fas fa-cubes"></i></div>
+          <h3>Clean Modular Code</h3>
+          <p>Every feature is an independent module. Easy to extend, debug, and maintain. Zero spaghetti code.</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon"><i class="fas fa-medal"></i></div>
+          <h3>Production Proven</h3>
+          <p>100+ commands delivered, 19 systems integrated, active on servers with thousands of members.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section section-dark" id="services">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-badge">WHAT I BUILD</span>
+        <h2>Any Bot, <span class="gradient-text">Any Purpose</span></h2>
+        <p>Every bot uses modern Discord Components for the best possible user experience.</p>
+      </div>
+      <div class="services-grid fade-in-group">
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-trophy"></i></div>
+          <h3>Tournament Bot</h3>
+          <p>Single/double elimination, round robin, Swiss. Auto bracket generation, match rooms, check-in system.</p>
+          <div class="comp-badges"><span>Buttons</span><span>Modals</span><span>Pagination</span></div>
+        </div>
+        <div class="service-card featured">
+          <div class="service-icon"><i class="fas fa-ranking-star"></i></div>
+          <h3>Tier / Ranking Bot</h3>
+          <p>Skill evaluation with gamemode select, ticket-based testing, auto-role assignment on tier change.</p>
+          <div class="comp-badges"><span>Buttons</span><span>Modals</span><span>Auto Role</span></div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-music"></i></div>
+          <h3>Music Bot</h3>
+          <p>YouTube playback, queue management, loop, volume, skip — with interactive control buttons.</p>
+          <div class="comp-badges"><span>Buttons</span><span>Views</span><span>Lavalink</span></div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-ticket"></i></div>
+          <h3>Ticket Bot</h3>
+          <p>Support tickets with claim/close, add/remove, subject modals, category organization, transcripts.</p>
+          <div class="comp-badges"><span>Buttons</span><span>Modals</span><span>Transcripts</span></div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-shield-halved"></i></div>
+          <h3>Moderation Bot</h3>
+          <p>Ban, kick, mute, warn, purge, lockdown, nuke — all with logging and appeal systems.</p>
+          <div class="comp-badges"><span>Buttons</span><span>Select Menus</span><span>Logging</span></div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-gift"></i></div>
+          <h3>Giveaway Bot</h3>
+          <p>Timed giveaways with button entry, auto-draw, reroll, multi-winner support, and full host controls.</p>
+          <div class="comp-badges"><span>Buttons</span><span>Timers</span><span>Auto Draw</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-badge">PORTFOLIO</span>
+        <h2>Real Bots, <span class="gradient-text">Real Results</span></h2>
+        <p>Actual bots I've built and deployed for MCPE gaming communities and Discord servers.</p>
+      </div>
+      <div class="fade-in-group">
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-info">
+              <span class="project-tag">FLAGSHIP</span>
+              <h3>SelesterTOURNEY V3</h3>
+              <p class="project-desc">The Ultimate MCPE PvP Bot — a complete esports infrastructure with <strong>100+ commands</strong> across <strong>19 integrated systems</strong>. The most feature-rich tournament bot in the MCPE community.</p>
+            </div>
+            <div class="project-tech">
+              <span>Python</span><span>discord.py</span><span>SQLite</span><span>Lavalink</span>
+            </div>
+          </div>
+          <div class="project-systems">
+            <div class="ps-group">
+              <span class="ps-title">Tournament</span>
+              <span class="ps-items">setup, create, enter, bracket, checkin, result, dq, standings, stats, history</span>
+            </div>
+            <div class="ps-group">
+              <span class="ps-title">Tier</span>
+              <span class="ps-items">setup, result, queue — 6 gamemodes</span>
+            </div>
+            <div class="ps-group">
+              <span class="ps-title">Music</span>
+              <span class="ps-items">play, stop, skip, queue, pause, resume, volume, loop</span>
+            </div>
+            <div class="ps-group">
+              <span class="ps-title">Moderation</span>
+              <span class="ps-items">ban, kick, mute, warn, purge, lockdown, nuke, slowmode</span>
+            </div>
+            <div class="ps-group">
+              <span class="ps-title">Tickets</span>
+              <span class="ps-items">panel, close, claim, add, remove, subject, transcript</span>
+            </div>
+            <div class="ps-group">
+              <span class="ps-title">More</span>
+              <span class="ps-items">Giveaways, Suggestions, Staff Apps, Comp 1v1, Auto-Role, Welcome</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-badge">100+ COMMANDS</span>
+            <span class="project-badge">19 SYSTEMS</span>
+            <span class="project-badge">V3 RELEASED</span>
+            <span class="project-badge">SQLite</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-info">
+              <span class="project-tag-alt">TIER SYSTEM</span>
+              <h3>MCPE ASIA Tier Bot</h3>
+              <p class="project-desc">A specialized tier evaluation portal — players get tested and ranked across 6 gamemodes with automatic role assignment on tier change.</p>
+            </div>
+            <div class="project-tech">
+              <span>Python</span><span>discord.py</span><span>SQLite</span>
+            </div>
+          </div>
+          <div class="project-systems">
+            <div class="ps-group">
+              <span class="ps-title">Tier System</span>
+              <span class="ps-items">setup, result, setrole, unsetrole, roles, history</span>
+            </div>
+            <div class="ps-group">
+              <span class="ps-title">Welcome</span>
+              <span class="ps-items">setup, test</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-badge">6 GAMEMODES</span>
+            <span class="project-badge">TICKET SYSTEM</span>
+            <span class="project-badge">AUTO ROLE</span>
+            <span class="project-badge">TIER MAPPING</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-info">
+              <span class="project-tag">MUSIC</span>
+              <h3>Harmony Music Bot</h3>
+              <p class="project-desc">High-quality music bot with Lavalink audio playback, playlist management, and fully interactive player controls.</p>
+            </div>
+            <div class="project-tech">
+              <span>Python</span><span>Lavalink</span><span>wavelink</span><span>SQLite</span>
+            </div>
+          </div>
+          <div class="project-systems">
+            <div class="ps-group">
+              <span class="ps-title">Playback</span>
+              <span class="ps-items">play, stop, skip, pause, resume, volume, loop, shuffle, nowplaying, queue</span>
+            </div>
+            <div class="ps-group">
+              <span class="ps-title">Playlist</span>
+              <span class="ps-items">create, add, remove, load, list</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-badge">LAVALINK</span>
+            <span class="project-badge">BUTTON CONTROLS</span>
+            <span class="project-badge">PLAYLISTS</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-info">
+              <span class="project-tag-alt">GIVEAWAYS</span>
+              <h3>Giveaway Bot</h3>
+              <p class="project-desc">Fully automated giveaway system with button entry, multi-winner support, scheduled draws, and complete host controls.</p>
+            </div>
+            <div class="project-tech">
+              <span>Python</span><span>discord.py</span><span>SQLite</span>
+            </div>
+          </div>
+          <div class="project-systems">
+            <div class="ps-group">
+              <span class="ps-title">Giveaway</span>
+              <span class="ps-items">start, reroll, end, list, cancel — button entry, auto-draw, multi-winner</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-badge">BUTTON ENTRY</span>
+            <span class="project-badge">AUTO DRAW</span>
+            <span class="project-badge">MULTI-WINNER</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-info">
+              <span class="project-tag">SUPPORT</span>
+              <h3>TicketBot Pro</h3>
+              <p class="project-desc">Premium support ticket system with claim/close, subject modals, add/remove members, category organization, and transcript archiving.</p>
+            </div>
+            <div class="project-tech">
+              <span>Python</span><span>discord.py</span><span>SQLite</span>
+            </div>
+          </div>
+          <div class="project-systems">
+            <div class="ps-group">
+              <span class="ps-title">Tickets</span>
+              <span class="ps-items">panel, close, add, remove, claim, subject, transcript, setup</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-badge">CLAIM SYSTEM</span>
+            <span class="project-badge">SUBJECT MODALS</span>
+            <span class="project-badge">TRANSCRIPTS</span>
+            <span class="project-badge">CATEGORIES</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section section-dark" id="process">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-badge">HOW IT WORKS</span>
+        <h2>Simple 5-Step <span class="gradient-text">Process</span></h2>
+        <p>From idea to deployment in days, not weeks.</p>
+      </div>
+      <div class="process-steps fade-in-group">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <i class="fas fa-comments step-icon"></i>
+          <h3>Discuss</h3>
+          <p>You tell me what you need.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <i class="fas fa-pen-ruler step-icon"></i>
+          <h3>Plan</h3>
+          <p>Architecture & timeline agreed.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <i class="fas fa-code step-icon"></i>
+          <h3>Build</h3>
+          <p>Clean, tested, polished code.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">04</div>
+          <i class="fas fa-rocket step-icon"></i>
+          <h3>Deploy</h3>
+          <p>Hosted 24/7 with setup guide.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">05</div>
+          <i class="fas fa-headset step-icon"></i>
+          <h3>Support</h3>
+          <p>7 days free support included.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-badge">PRICING</span>
+        <h2>Transparent Pricing, <span class="gradient-text">No Surprises</span></h2>
+        <p>All bots come with clean code, SQLite database, and a setup guide included.</p>
+      </div>
+      <div class="pricing-grid fade-in-group">
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <span class="pricing-tier">BASIC</span>
+            <div class="pricing-price"><span class="price">$25</span></div>
+            <p class="pricing-desc">For small servers</p>
+          </div>
+          <ul class="pricing-features">
+            <li>1-2 systems</li>
+            <li>5-10 slash commands</li>
+            <li>Welcome / autorole / fun</li>
+            <li>SQLite database</li>
+            <li>7-day support</li>
+          </ul>
+          <a href="#contact" class="btn-primary pricing-btn">Get Started</a>
+        </div>
+        <div class="pricing-card pricing-featured">
+          <div class="pricing-popular">MOST POPULAR</div>
+          <div class="pricing-header">
+            <span class="pricing-tier">STANDARD</span>
+            <div class="pricing-price"><span class="price">$50</span></div>
+            <p class="pricing-desc">For growing communities</p>
+          </div>
+          <ul class="pricing-features">
+            <li>4-6 systems</li>
+            <li>20-40 slash commands</li>
+            <li>Moderation + tickets</li>
+            <li>Suggestions + giveaways</li>
+            <li>Staff applications</li>
+            <li>Button/Modal components</li>
+            <li>7-day support</li>
+          </ul>
+          <a href="#contact" class="btn-primary pricing-btn">Get Started</a>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <span class="pricing-tier">PREMIUM</span>
+            <div class="pricing-price"><span class="price">$100</span></div>
+            <p class="pricing-desc">Full multipurpose bot</p>
+          </div>
+          <ul class="pricing-features">
+            <li>50-100+ commands</li>
+            <li>Tournaments + tier testing</li>
+            <li>Ranked matchmaking + music</li>
+            <li>Everything in Standard</li>
+            <li>Component V2 features</li>
+            <li>14-day support</li>
+          </ul>
+          <a href="#contact" class="btn-primary pricing-btn">Get Started</a>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <span class="pricing-tier">CUSTOM</span>
+            <div class="pricing-price"><span class="price">Let's Talk</span></div>
+            <p class="pricing-desc">Bespoke, any spec</p>
+          </div>
+          <ul class="pricing-features">
+            <li>Fully custom specification</li>
+            <li>Private hosting available</li>
+            <li>Ongoing updates & maintenance</li>
+            <li>Priority support</li>
+            <li>Source code included</li>
+          </ul>
+          <a href="#contact" class="btn-primary pricing-btn">Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-badge">TECH STACK</span>
+        <h2>Tools & <span class="gradient-text">Technologies</span></h2>
+        <p>The technologies I use to build reliable, scalable Discord bots.</p>
+      </div>
+      <div class="skills-grid fade-in-group">
+        <div class="skill-item"><i class="fab fa-python"></i> Python</div>
+        <div class="skill-item"><i class="fas fa-code"></i> discord.py</div>
+        <div class="skill-item"><i class="fas fa-database"></i> SQLite</div>
+        <div class="skill-item"><i class="fas fa-headphones"></i> Lavalink</div>
+        <div class="skill-item"><i class="fas fa-plug"></i> wavelink</div>
+        <div class="skill-item"><i class="fas fa-globe"></i> aiohttp</div>
+        <div class="skill-item"><i class="fas fa-image"></i> Pillow</div>
+        <div class="skill-item"><i class="fas fa-table"></i> tabulate</div>
+        <div class="skill-item"><i class="fab fa-js"></i> JavaScript</div>
+        <div class="skill-item"><i class="fab fa-html5"></i> HTML/CSS</div>
+        <div class="skill-item"><i class="fab fa-git-alt"></i> Git</div>
+        <div class="skill-item"><i class="fas fa-key"></i> dotenv</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-badge">TESTIMONIALS</span>
+        <h2>What Clients <span class="gradient-text">Say</span></h2>
+        <p>Don't take my word for it — hear from people I've worked with.</p>
+      </div>
+      <div class="testimonial-grid fade-in-group">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The tournament bot exceeded expectations. Flawless bracket generation and match room system."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+            <div><strong>Server Owner</strong><span>MCPE Gaming Community</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Auto-role assignment on tier change saved us hours of manual work. Clean code, fast delivery."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+            <div><strong>MCPE ASIA Admin</strong><span>Discord Server</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Professional, responsive, and outstanding code quality. Bot was running within an hour."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+            <div><strong>Community Lead</strong><span>MCPE Server</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <footer id="contact">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-badge">GET IN TOUCH</span>
+        <h2>Ready to Build Your <span class="gradient-text">Bot?</span></h2>
+        <p>Tell me your idea and I'll make it happen.</p>
+      </div>
+      <div class="contact-links fade-in-group">
+        <a href="https://discord.com/users/arunav12345" class="contact-card" id="discord-link">
+          <div class="contact-icon"><i class="fab fa-discord"></i></div>
+          <div class="contact-label">Discord</div>
+          <div class="contact-value">arunav12345</div>
+        </a>
+        <a href="https://github.com/arunavvishwakarma3-max" class="contact-card" id="github-link">
+          <div class="contact-icon"><i class="fab fa-github"></i></div>
+          <div class="contact-label">GitHub</div>
+          <div class="contact-value">github.com/arunavvishwakarma3-max</div>
+        </a>
+        <a href="mailto:arunavvishwakarma3@gmail.com" class="contact-card">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div class="contact-label">Email</div>
+          <div class="contact-value">arunavvishwakarma3@gmail.com</div>
+        </a>
+      </div>
+      <div class="contact-form fade-in">
+        <h3>Or send me a message directly</h3>
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Your Email" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <input type="text" placeholder="Bot Type / Project Idea" required>
+          </div>
+          <div class="form-group">
+            <textarea placeholder="Describe what you need in detail..." rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Arunav. Built with <i class="fas fa-heart" style="color: var(--purple);"></i> for the MCPE community.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

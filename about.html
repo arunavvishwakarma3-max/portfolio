@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Arunav</title>
+  <link rel="icon" type="image/png" href="https://i.imgur.com/g8o468o.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .page-enter {
+      position: fixed; inset: 0; z-index: 9999;
+      background: #0a0a0f; pointer-events: none;
+      animation: pageFade 0.8s ease 0.1s forwards;
+    }
+    @keyframes pageFade {
+      from { opacity: 1; }
+      to { opacity: 0; }
+    }
+    .about-hero {
+      min-height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 120px 24px 60px;
+      text-align: center;
+      position: relative;
+      background:
+        radial-gradient(ellipse at 30% 30%, rgba(155,89,182,0.1), transparent 60%),
+        radial-gradient(ellipse at 70% 70%, rgba(0,210,255,0.07), transparent 60%);
+    }
+    .about-hero h1 { font-size: clamp(32px, 5vw, 52px); font-weight: 900; color: var(--text-bright); margin-bottom: 14px; }
+    .about-hero p { max-width: 550px; margin: 0 auto; color: var(--text-dim); font-size: 16px; line-height: 1.7; }
+    .about-content { padding: 60px 0 100px; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+    .about-card {
+      background: var(--glass); border: 1px solid var(--glass-border);
+      border-radius: var(--radius); padding: 32px;
+    }
+    .about-card h3 { font-size: 18px; font-weight: 700; color: var(--text-bright); margin-bottom: 12px; }
+    .about-card p { font-size: 14px; color: var(--text-dim); line-height: 1.7; }
+    .about-card ul { list-style: none; }
+    .about-card ul li { padding: 8px 0; font-size: 14px; color: var(--text-dim); border-bottom: 1px solid rgba(255,255,255,0.03); }
+    .about-card ul li:last-child { border: none; }
+    .about-card ul li::before { content: "\2713 "; color: var(--cyan); font-weight: 700; }
+    .about-cta {
+      text-align: center; padding: 60px 0;
+      border-top: 1px solid rgba(255,255,255,0.04);
+    }
+    .about-cta h2 { font-size: 24px; font-weight: 800; color: var(--text-bright); margin-bottom: 8px; }
+    .about-cta p { color: var(--text-dim); margin-bottom: 24px; }
+    @media (max-width: 768px) {
+      .about-grid { grid-template-columns: 1fr; }
+      .about-hero { min-height: 50vh; padding: 100px 24px 40px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-enter" id="pageEnter"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="portfolio.html" class="nav-logo">Arunav<span class="logo-dot">.</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="portfolio.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="faq.html" class="nav-link">FAQ</a>
+        <a href="portfolio.html#services" class="nav-link">Services</a>
+        <a href="portfolio.html#pricing" class="nav-link">Pricing</a>
+        <a href="portfolio.html#contact" class="nav-link nav-cta">Contact</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="about-hero">
+    <div>
+      <div class="section-badge" style="margin-bottom: 16px;">ABOUT ME</div>
+      <h1>Building bots that <span class="gradient-text">communities love</span></h1>
+      <p>I'm a Discord bot developer specializing in Python and discord.py. I build production-grade bots for MCPE gaming communities with clean code and modern features.</p>
+    </div>
+  </div>
+
+  <div class="about-content">
+    <div class="container">
+      <div class="about-grid">
+        <div>
+          <div class="about-card" style="margin-bottom: 24px;">
+            <h3><i class="fas fa-user" style="color: var(--purple); margin-right: 8px;"></i> Who I Am</h3>
+            <p>I've been building Discord bots for MCPE communities since the early days of discord.py. What started as a hobby quickly became a full-service bot development practice — delivering everything from simple moderation tools to full tournament engines with 100+ commands.</p>
+            <br>
+            <p>Every bot I build is modular, well-documented, and built with modern Discord components (buttons, modals, select menus, persistent views). I don't do spaghetti code.</p>
+          </div>
+          <div class="about-card">
+            <h3><i class="fas fa-crown" style="color: var(--purple); margin-right: 8px;"></i> What I Offer</h3>
+            <ul>
+              <li>Custom Discord bot development</li>
+              <li>Tournament & tier systems</li>
+              <li>Music, moderation, ticket bots</li>
+              <li>Database design (SQLite)</li>
+              <li>Bot hosting & deployment</li>
+              <li>Ongoing maintenance & support</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="about-card" style="margin-bottom: 24px;">
+            <h3><i class="fas fa-code" style="color: var(--purple); margin-right: 8px;"></i> Tech Stack</h3>
+            <ul>
+              <li>Python / discord.py</li>
+              <li>SQLite databases</li>
+              <li>Lavalink / wavelink</li>
+              <li>aiohttp / Pillow</li>
+              <li>Git & version control</li>
+              <li>HTML / CSS / JavaScript</li>
+            </ul>
+          </div>
+          <div class="about-card">
+            <h3><i class="fas fa-medal" style="color: var(--purple); margin-right: 8px;"></i> Stats</h3>
+            <ul>
+              <li>150+ commands built</li>
+              <li>19 systems integrated</li>
+              <li>12+ bots delivered</li>
+              <li>Active on 5+ servers</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-cta">
+        <h2>Want to work together?</h2>
+        <p>Tell me your idea and I'll build it.</p>
+        <a href="portfolio.html#contact" class="btn-primary">Get in Touch <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
